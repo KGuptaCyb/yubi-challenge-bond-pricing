@@ -1,6 +1,6 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Khushi Gupta
-**Institution & Roll Identifier:** [College Name | Roll Number]
+**Institution & Roll Identifier:** Vellore Institute of Technology, Bhopal | 23BCY10036
 **GitHub Repository Link:** https://github.com/KGuptaCyb/yubi-challenge-bond-pricing
 **Target Commit Hash:** `c8f6a8ceeb1a0002734baaef242336bb08fc13b6`
 
