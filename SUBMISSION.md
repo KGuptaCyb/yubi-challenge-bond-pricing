@@ -2,7 +2,7 @@
 **Candidate Name:** Khushi Gupta
 **Institution & Roll Identifier:** [College Name | Roll Number]
 **GitHub Repository Link:** https://github.com/KGuptaCyb/yubi-challenge-bond-pricing
-**Target Commit Hash:** [SHA]
+**Target Commit Hash:** `c8f6a8ceeb1a0002734baaef242336bb08fc13b6`
 
 ### 1. Problem Definition
 Price fixed-rate bonds exactly as the market does (day counts, stubs, end-of-month rules, calendars, settlement lags) for a large book, quickly and with identical answers on every run. "Price elasticity" has two readings, and both are delivered: price sensitivity to yield (duration, convexity, DV01, yield elasticity) and investor demand response to price, estimated from trade prints.
