@@ -1,0 +1,32 @@
+{
+  "environment": {
+    "python": "3.12.2",
+    "numpy": "2.5.5",
+    "machine": "arm64",
+    "system": "Darwin",
+    "cpus": 8
+  },
+  "n_bonds": 100000,
+  "seed": 42,
+  "trade_date": "2026-12-04",
+  "max_flows_per_bond": 480,
+  "total_cash_flows": 5611205,
+  "compile_seconds": 7.9089,
+  "settlement_roll_seconds": 2.0435,
+  "price_and_risk_seconds": 0.07819,
+  "price_and_risk_bonds_per_sec": 1278925,
+  "yield_solve_seconds": 0.69855,
+  "yield_solve_bonds_per_sec": 143155,
+  "yield_solve_converged_pct": 100.0,
+  "zspread_solve_bonds_per_sec": 61233,
+  "naive_python_loop_bonds_per_sec": 52635,
+  "vectorised_speedup_vs_naive": 24.3,
+  "single_bond_latency_us": {
+    "p50": 17.5,
+    "p99": 20.29,
+    "p99_9": 40.13
+  },
+  "max_abs_dirty_err_vs_decimal_per100": 1.1368683772161603e-13,
+  "max_abs_yield_roundtrip_err": 6.453171330633722e-14,
+  "deterministic": true
+}

@@ -1,0 +1,2 @@
+# Runtime dependencies — fully pinned (generated from a clean Python 3.12 venv)
+numpy==2.5.5
